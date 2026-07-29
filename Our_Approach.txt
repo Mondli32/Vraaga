@@ -1,0 +1,29 @@
+Phase 1: Understand the Problem
+
+- test data
+--> What is this data? User data
+--> How does this data look like? email address + password
+
+- various data sources
+--> What are these various data sources?
+--> spreadsheets or databases
+
+spreadsheet
+--> What is the file name?
+--> What is the sheet name?
+--> Does the data have headers?
+
+Database
+--> What type of database is it?
+--> What is the database name?
+--> How do I connect to the database?
+--> What is the table name?
+--> How does the data in the table look like?
+
+What
+How
+
+
+such as spreadsheets or databases. When automation scripts are tightly coupled to one data source, any change requires modifying the existing code, making it difficult to maintain, reuse, and extend.
+
+The goal is to design a solution that allows automation to retrieve data from multiple sources without changing the test scripts. This results in a more flexible, scalable, and maintainable automation framework.
